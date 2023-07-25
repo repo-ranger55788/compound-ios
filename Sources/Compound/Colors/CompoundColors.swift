@@ -29,7 +29,7 @@ public struct CompoundColors {
     ///
     /// Note: Whilst this references `CompoundLightDesignTokens`, all generated tokens are aware
     /// of dark and high contract variants the generated collections each contain the same token set.
-    private static let compound = CompoundLightDesignTokens.self
+    private static let compound = CompoundColorTokens.self
     
     public let iconOnSolidPrimary = compound.colorIconOnSolidPrimary
     public let iconInfoPrimary = compound.colorIconInfoPrimary
